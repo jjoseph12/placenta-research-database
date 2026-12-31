@@ -1,291 +1,70 @@
-<!DOCTYPE html>
+
+
+
+
+
+
+
+
+
+
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GSE211881 - Placenta Study Atlas</title>
-    <meta name="description" content="Transcriptome analysis of wild-type and mir-125b-2 maternal knock-out mice whole brain by Next Generation Sequencing">
-    <link rel="stylesheet" href="/placenta-research-database/static/style.css?v=20260813-8">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GSE211881 · Placenta Study Atlas</title>
+    <meta name="description" content="Explore placental omics studies in GEO and five other repositories. Find study metadata, pregnancy information and supporting publications.">
+    <link rel="icon" type="image/svg+xml" href="/placenta-research-database/static/atlas.svg">
+    <link rel="preload" href="/placenta-research-database/static/source-sans-3.woff2?v=atlas-16" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/placenta-research-database/static/style.css?v=atlas-22">
+    <meta name="robots" content="noindex">
+
+    <link rel="stylesheet" href="/placenta-research-database/static/years.css?v=atlas-20">
+
 </head>
-
-<body>
-    <nav class="topbar">
-        <a class="brand" href="/placenta-research-database/">Placenta Study Atlas</a>
-        <div class="nav-links">
-            <a href="/placenta-research-database/">Index</a>
-            <a class="active" href="/placenta-research-database/repository.html">Studies</a>
+<body data-site-base="/placenta-research-database/" data-page-suffix=".html">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="masthead">
+        <div class="wrap">
+            <a href="/placenta-research-database/" class="brand" aria-label="Placenta Study Atlas home">
+                <img width="42" height="42" src="/placenta-research-database/static/atlas.svg" alt="">
+                Placenta Study Atlas
+            </a>
+            <nav aria-label="Main">
+                <a href="/placenta-research-database/repository.html" class="index-link" aria-current="page">GEO studies</a>
+                <a href="/placenta-research-database/datasets.html"><span class="long-name">Other repositories</span><span class="small-name">Other data</span></a>
+                <a href="/placenta-research-database/about.html">About<span> the atlas</span></a>
+                <a class="suggest-link" href="/placenta-research-database/suggest.html">Suggest<span> a dataset</span></a>
+            </nav>
         </div>
-    </nav>
+    </header>
+    <main id="main">
+
+<article class="wrap record">
+    <nav class="record-nav"><a class="back-link" href="/placenta-research-database/repository.html"><svg class="chevron" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m6 2 6 6-6 6"/></svg> Browse GEO studies</a></nav>
+    <header class="record-title">
+        <h1>GEO series GSE211881</h1>
+        <p>This series appeared in an earlier edition of the atlas. The current workbook does not include it.</p>
+        <a class="browse" href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211881">View GSE211881 in GEO <svg class="arrow" viewBox="0 0 20 16" width="18" height="16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1 8h17m-7-7 7 7-7 7"/></svg></a>
+    </header>
+</article>
 
-    <main class="detail-shell">
-        <a class="back-link" href="/placenta-research-database/repository.html">Back to studies</a>
-
-        <article class="detail-hero">
-            <div>
-                <p class="detail-accession">GSE211881</p>
-                <h1>Transcriptome analysis of wild-type and mir-125b-2 maternal knock-out mice whole brain by Next Generation Sequencing</h1>
-            </div>
-        </article>
-
-        <section class="record-strip" aria-label="Study summary">
-            <div>
-                <span>Organism</span>
-                <strong>Mus musculus</strong>
-            </div>
-            <div>
-                <span>Samples</span>
-                <strong>0</strong>
-            </div>
-            <div>
-                <span>Data type</span>
-                <strong>Expression profiling by high throughput sequencing</strong>
-            </div>
-            <div>
-                <span>Library strategy</span>
-                <strong>RNA-Seq</strong>
-            </div>
-            <div>
-                <span>Trimester</span>
-                <strong>Not reported</strong>
-            </div>
-            <div>
-                <span>Sample country</span>
-                <strong>Taiwan</strong>
-            </div>
-        </section>
-
-        <section class="record-layout">
-            <div class="record-content">
-                <details class="record-panel" id="study-details" open>
-                    <summary>
-                        <span>
-                            <strong>Study details</strong>
-                            <small>Samples, assay, platform, and submission</small>
-                        </span>
-                    </summary>
-                    <div class="record-panel-body">
-                        <section class="field-group sample-group">
-                            <h3>Sample characteristics</h3>
-
-                            <ul class="characteristic-list">
-
-                                <li>tissue: whole brain</li>
-
-                                <li>strain: C57BL/6</li>
-
-                                <li>genotype: Wildtype</li>
-
-                                <li>developmental stage: post-natal day 0</li>
-
-                                <li>genotype: maternal mir-125-2 KO</li>
-
-                            </ul>
-
-                        </section>
-
-                        <div class="panel-grid">
-                            <section class="field-group">
-                                <h3>Assay and platform</h3>
-                                <dl class="field-list">
-                                    <div><dt>Extracted molecule</dt><dd>total RNA</dd></div>
-                                    <div><dt>Library source</dt><dd>transcriptomic</dd></div>
-                                    <div><dt>Library selection</dt><dd>cDNA</dd></div>
-                                    <div><dt>Instrument model</dt><dd>Illumina NovaSeq 6000</dd></div>
-                                    <div><dt>Platform ID</dt><dd>GPL24247</dd></div>
-                                    <div><dt>SRA Study ID</dt><dd>Not reported</dd></div>
-                                    <div><dt>BioProject ID</dt><dd>PRJNA872496</dd></div>
-                                    <div><dt>File types</dt><dd>xlsx</dd></div>
-                                </dl>
-                            </section>
-
-                            <section class="field-group">
-                                <h3>Submission</h3>
-                                <dl class="field-list">
-                                    <div><dt>Organization</dt><dd>National Taiwan University College of Medicine</dd></div>
-                                    <div><dt>Contact</dt><dd>Hsien-Sung Huang</dd></div>
-                                    <div><dt>Email</dt><dd>huang.hsiensung@gmail.com</dd></div>
-                                    <div><dt>Submitter country</dt><dd>Taiwan</dd></div>
-                                    <div><dt>Hospital / center</dt><dd>National Taiwan University Hospital</dd></div>
-                                    <div><dt>Submitted</dt><dd>08/23/2022</dd></div>
-                                    <div><dt>Last updated</dt><dd>06/19/2023</dd></div>
-                                    <div><dt>Supervisor / PI</dt><dd>Hsien-Sung Huang</dd></div>
-                                    <div><dt>Supervisor email</dt><dd>huang.hsiensung@gmail.com</dd></div>
-                                </dl>
-                            </section>
-                        </div>
-                    </div>
-                </details>
-
-
-                <details class="record-panel" id="methods">
-                    <summary>
-                        <span>
-                            <strong>Methods</strong>
-                            <small>Assay, extraction, and data processing text</small>
-                        </span>
-                    </summary>
-                    <div class="record-panel-body method-stack">
-
-                        <section class="method-block">
-                            <h3>Assay description</h3>
-                            <p class="long-text">We analyzed the gene expression pattern of whole brain of wildtype and mir-125b-2 maternal knockout mice at post-natal day 0.</p>
-                        </section>
-
-
-                        <section class="method-block">
-                            <h3>Extraction protocol</h3>
-                            <p class="long-text">Mice hippocampus was isolated and digested by QIAzol, and then extracted by Qiagen miRNeasy Micro kit (# 217084). Six WT or six maternal KO total RNA samples were pooled together equally as one to get pooled WT and pooled maternal KO sample. Before libray, perform rRNA depletion with Ribo-Zero Gold rRNA Removal Kit(#MRZG126). Then, Library were preparaed according to the Illumina&#39;s official protocol by Agilent&#39;s SureSelect Strand-Specific RNA Library Preparation Kit(#G9691A).</p>
-                        </section>
-
-
-                    </div>
-                </details>
-
-
-                <details class="record-panel" id="pregnancy-context">
-                    <summary>
-                        <span>
-                            <strong>Pregnancy and phenotype</strong>
-                            <small>Timing, participant metadata, and complications</small>
-                        </span>
-                    </summary>
-                    <div class="record-panel-body panel-grid">
-                        <section class="field-group">
-                            <h3>Timing and participants</h3>
-                            <dl class="field-list">
-                                <div><dt>Birthweight provided</dt><dd>Not reported</dd></div>
-                                <div><dt>GA at delivery provided</dt><dd>Not reported</dd></div>
-                                <div><dt>GA at delivery weeks</dt><dd>Not reported</dd></div>
-                                <div><dt>GA at collection provided</dt><dd>Not reported</dd></div>
-                                <div><dt>GA at collection weeks</dt><dd>Not reported</dd></div>
-                                <div><dt>Offspring sex provided</dt><dd>Not reported</dd></div>
-                                <div><dt>Parity provided</dt><dd>Not reported</dd></div>
-                                <div><dt>Gravidity provided</dt><dd>Not reported</dd></div>
-                                <div><dt>Race / ethnicity provided</dt><dd>Not reported</dd></div>
-                                <div><dt>Genetic ancestry provided</dt><dd>Not reported</dd></div>
-                                <div><dt>Mode of delivery provided</dt><dd>Not reported</dd></div>
-                            </dl>
-                        </section>
-
-                        <section class="field-group">
-                            <h3>Phenotypes and complications</h3>
-                            <dl class="field-list">
-                                <div><dt>Complication samples collected</dt><dd>Not reported</dd></div>
-                                <div><dt>Pregnancy complications</dt><dd>Not reported</dd></div>
-                                <div><dt>Fetal complications listed</dt><dd>Not reported</dd></div>
-                                <div><dt>Fetal complications</dt><dd>Not reported</dd></div>
-                                <div><dt>Other phenotypes</dt><dd>Not reported</dd></div>
-                                <div><dt>Main topic</dt><dd>This paper investigates the imprinting status of MIR125B2, a microRNA, in the brain and its functional roles, revealing paternal expression and its impact on neuronal function and behavior.</dd></div>
-                            </dl>
-                        </section>
-                    </div>
-                </details>
-
-
-            </div>
-
-            <aside class="record-aside" aria-label="Record sources">
-                <section class="source-note">
-                    <h2>Record sources</h2>
-                    <dl class="source-status-list">
-                        <div><dt>Metadata</dt><dd>GEO</dd></div>
-                        <div>
-                            <dt>Publication</dt>
-                            <dd>Linked</dd>
-                        </div>
-                        <div>
-                            <dt>Review evidence</dt>
-                            <dd>Not linked</dd>
-                        </div>
-
-                    </dl>
-
-                    <div class="external-grid" aria-label="Record identifiers">
-
-                        <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211881" target="_blank"
-                            rel="noopener">GEO: GSE211881</a>
-
-
-                        <a href="https://pubmed.ncbi.nlm.nih.gov/36918719/" target="_blank"
-                            rel="noopener">PMID: 36918719</a>
-
-
-                        <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10014956/" target="_blank"
-                            rel="noopener">PMC: PMC10014956</a>
-
-
-                        <a href="https://doi.org/10.1038/s42003-023-04655-y" target="_blank" rel="noopener">DOI: 10.1038/s42003-023-04655-y</a>
-
-                    </div>
-                </section>
-            </aside>
-        </section>
-
-
-
-        <nav class="entry-navigation" aria-label="Study record pages">
-
-            <a class="entry-page-link entry-page-arrow"
-                href="/placenta-research-database/entry/676.html"
-                aria-label="Previous record" title="Previous record">&lsaquo;</a>
-
-
-
-            <a class="entry-page-link" href="/placenta-research-database/entry/1.html">1</a>
-            <span class="entry-page-ellipsis" aria-hidden="true">...</span>
-
-
-
-
-
-            <a class="entry-page-link"
-                href="/placenta-research-database/entry/675.html">675</a>
-
-
-
-
-
-            <a class="entry-page-link"
-                href="/placenta-research-database/entry/676.html">676</a>
-
-
-
-
-
-            <span class="entry-page-link is-current" aria-current="page">677</span>
-
-
-
-
-
-            <a class="entry-page-link"
-                href="/placenta-research-database/entry/678.html">678</a>
-
-
-
-
-
-            <a class="entry-page-link"
-                href="/placenta-research-database/entry/679.html">679</a>
-
-
-
-
-
-            <span class="entry-page-ellipsis" aria-hidden="true">...</span>
-            <a class="entry-page-link"
-                href="/placenta-research-database/entry/1721.html">1721</a>
-
-
-
-            <a class="entry-page-link entry-page-arrow"
-                href="/placenta-research-database/entry/678.html"
-                aria-label="Next record" title="Next record">&rsaquo;</a>
-
-        </nav>
     </main>
+    <footer class="site-footer">
+        <div class="wrap">
+            <a href="/placenta-research-database/about.html#sources">Sources and methods</a>
+            <a href="/placenta-research-database/about.html#search-help">Search help</a>
+        </div>
+    </footer>
+
+    <script src="/placenta-research-database/static/researchers.js?v=atlas-21" defer></script>
+    <script src="/placenta-research-database/static/years.js?v=atlas-20" defer></script>
+
+
+    <script src="/placenta-research-database/static/studies.js?v=atlas-23" defer></script>
+
+    <script src="/placenta-research-database/static/atlas.js?v=atlas-22" defer></script>
 
 </body>
-
 </html>

@@ -1,297 +1,70 @@
-<!DOCTYPE html>
+
+
+
+
+
+
+
+
+
+
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GSE208305 - Placenta Study Atlas</title>
-    <meta name="description" content="PADI function in trophoblast stem cells">
-    <link rel="stylesheet" href="/placenta-research-database/static/style.css?v=20260813-8">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GSE208305 · Placenta Study Atlas</title>
+    <meta name="description" content="Explore placental omics studies in GEO and five other repositories. Find study metadata, pregnancy information and supporting publications.">
+    <link rel="icon" type="image/svg+xml" href="/placenta-research-database/static/atlas.svg">
+    <link rel="preload" href="/placenta-research-database/static/source-sans-3.woff2?v=atlas-16" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/placenta-research-database/static/style.css?v=atlas-22">
+    <meta name="robots" content="noindex">
+
+    <link rel="stylesheet" href="/placenta-research-database/static/years.css?v=atlas-20">
+
 </head>
-
-<body>
-    <nav class="topbar">
-        <a class="brand" href="/placenta-research-database/">Placenta Study Atlas</a>
-        <div class="nav-links">
-            <a href="/placenta-research-database/">Index</a>
-            <a class="active" href="/placenta-research-database/repository.html">Studies</a>
+<body data-site-base="/placenta-research-database/" data-page-suffix=".html">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="masthead">
+        <div class="wrap">
+            <a href="/placenta-research-database/" class="brand" aria-label="Placenta Study Atlas home">
+                <img width="42" height="42" src="/placenta-research-database/static/atlas.svg" alt="">
+                Placenta Study Atlas
+            </a>
+            <nav aria-label="Main">
+                <a href="/placenta-research-database/repository.html" class="index-link" aria-current="page">GEO studies</a>
+                <a href="/placenta-research-database/datasets.html"><span class="long-name">Other repositories</span><span class="small-name">Other data</span></a>
+                <a href="/placenta-research-database/about.html">About<span> the atlas</span></a>
+                <a class="suggest-link" href="/placenta-research-database/suggest.html">Suggest<span> a dataset</span></a>
+            </nav>
         </div>
-    </nav>
+    </header>
+    <main id="main">
+
+<article class="wrap record">
+    <nav class="record-nav"><a class="back-link" href="/placenta-research-database/repository.html"><svg class="chevron" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m6 2 6 6-6 6"/></svg> Browse GEO studies</a></nav>
+    <header class="record-title">
+        <h1>GEO series GSE208305</h1>
+        <p>This series appeared in an earlier edition of the atlas. The current workbook does not include it.</p>
+        <a class="browse" href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE208305">View GSE208305 in GEO <svg class="arrow" viewBox="0 0 20 16" width="18" height="16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1 8h17m-7-7 7 7-7 7"/></svg></a>
+    </header>
+</article>
 
-    <main class="detail-shell">
-        <a class="back-link" href="/placenta-research-database/repository.html">Back to studies</a>
-
-        <article class="detail-hero">
-            <div>
-                <p class="detail-accession">GSE208305</p>
-                <h1>PADI function in trophoblast stem cells</h1>
-            </div>
-        </article>
-
-        <section class="record-strip" aria-label="Study summary">
-            <div>
-                <span>Organism</span>
-                <strong>Mus musculus</strong>
-            </div>
-            <div>
-                <span>Samples</span>
-                <strong>36</strong>
-            </div>
-            <div>
-                <span>Data type</span>
-                <strong>Expression profiling by high throughput sequencing, Methylation profiling by high throughput sequencing</strong>
-            </div>
-            <div>
-                <span>Library strategy</span>
-                <strong>RNA-Seq, MeDIP-Seq</strong>
-            </div>
-            <div>
-                <span>Trimester</span>
-                <strong>Not reported</strong>
-            </div>
-            <div>
-                <span>Sample country</span>
-                <strong>Canada</strong>
-            </div>
-        </section>
-
-        <section class="record-layout">
-            <div class="record-content">
-                <details class="record-panel" id="study-details" open>
-                    <summary>
-                        <span>
-                            <strong>Study details</strong>
-                            <small>Samples, assay, platform, and submission</small>
-                        </span>
-                    </summary>
-                    <div class="record-panel-body">
-                        <section class="field-group sample-group">
-                            <h3>Sample characteristics</h3>
-
-                            <ul class="characteristic-list">
-
-                                <li>cell line: TS-Rs26</li>
-
-                                <li>cell type: Trophoblast stem cells</li>
-
-                                <li>genotype: WT</li>
-
-                                <li>cell state: stem</li>
-
-                                <li>genotype: Padi2 KO</li>
-
-                                <li>genotype: Padi3 KO</li>
-
-                                <li>genotype: Padi4 KO</li>
-
-                                <li>genotype: Padi2/3 DKO</li>
-
-                            </ul>
-
-                        </section>
-
-                        <div class="panel-grid">
-                            <section class="field-group">
-                                <h3>Assay and platform</h3>
-                                <dl class="field-list">
-                                    <div><dt>Extracted molecule</dt><dd>total RNA, genomic DNA</dd></div>
-                                    <div><dt>Library source</dt><dd>transcriptomic, genomic</dd></div>
-                                    <div><dt>Library selection</dt><dd>cDNA, 5-methylcytidine antibody</dd></div>
-                                    <div><dt>Instrument model</dt><dd>Illumina NovaSeq 6000</dd></div>
-                                    <div><dt>Platform ID</dt><dd>GPL24247</dd></div>
-                                    <div><dt>SRA Study ID</dt><dd>Not reported</dd></div>
-                                    <div><dt>BioProject ID</dt><dd>PRJNA859160</dd></div>
-                                    <div><dt>File types</dt><dd>tar</dd></div>
-                                </dl>
-                            </section>
-
-                            <section class="field-group">
-                                <h3>Submission</h3>
-                                <dl class="field-list">
-                                    <div><dt>Organization</dt><dd>University of Calgary</dd></div>
-                                    <div><dt>Contact</dt><dd>Myriam Hemberger</dd></div>
-                                    <div><dt>Email</dt><dd>myriam.hemberger@ucalgary.ca</dd></div>
-                                    <div><dt>Submitter country</dt><dd>Canada</dd></div>
-                                    <div><dt>Hospital / center</dt><dd>University of Calgary</dd></div>
-                                    <div><dt>Submitted</dt><dd>07/15/2022</dd></div>
-                                    <div><dt>Last updated</dt><dd>11/09/2022</dd></div>
-                                    <div><dt>Supervisor / PI</dt><dd>Myriam Hemberger</dd></div>
-                                    <div><dt>Supervisor email</dt><dd>myriam.hemberger@ucalgary.ca</dd></div>
-                                </dl>
-                            </section>
-                        </div>
-                    </div>
-                </details>
-
-
-                <details class="record-panel" id="methods">
-                    <summary>
-                        <span>
-                            <strong>Methods</strong>
-                            <small>Assay, extraction, and data processing text</small>
-                        </span>
-                    </summary>
-                    <div class="record-panel-body method-stack">
-
-                        <section class="method-block">
-                            <h3>Assay description</h3>
-                            <p class="long-text">Comparative gene expression profiling analysis by RNA-seq analsysis and DNA methylation profiling by meDIP-seq data for Padi2/3 DKO cells and WT trophoblast stem cells.</p>
-                        </section>
-
-
-                        <section class="method-block">
-                            <h3>Extraction protocol</h3>
-                            <p class="long-text">RNA was harvested using Trizol reagant and DNA was harvested using standard SDS lysis buffer RNA libraries for RNA-seq were prepared using Ultra II Directional RNA Library Prep kit. meDIP libraries were prepared using NEB ultra II DNA Library Prep kit.</p>
-                        </section>
-
-
-                    </div>
-                </details>
-
-
-                <details class="record-panel" id="pregnancy-context">
-                    <summary>
-                        <span>
-                            <strong>Pregnancy and phenotype</strong>
-                            <small>Timing, participant metadata, and complications</small>
-                        </span>
-                    </summary>
-                    <div class="record-panel-body panel-grid">
-                        <section class="field-group">
-                            <h3>Timing and participants</h3>
-                            <dl class="field-list">
-                                <div><dt>Birthweight provided</dt><dd>Not reported</dd></div>
-                                <div><dt>GA at delivery provided</dt><dd>Not reported</dd></div>
-                                <div><dt>GA at delivery weeks</dt><dd>Not reported</dd></div>
-                                <div><dt>GA at collection provided</dt><dd>Not reported</dd></div>
-                                <div><dt>GA at collection weeks</dt><dd>Not reported</dd></div>
-                                <div><dt>Offspring sex provided</dt><dd>Not reported</dd></div>
-                                <div><dt>Parity provided</dt><dd>Not reported</dd></div>
-                                <div><dt>Gravidity provided</dt><dd>Not reported</dd></div>
-                                <div><dt>Race / ethnicity provided</dt><dd>Not reported</dd></div>
-                                <div><dt>Genetic ancestry provided</dt><dd>Not reported</dd></div>
-                                <div><dt>Mode of delivery provided</dt><dd>Not reported</dd></div>
-                            </dl>
-                        </section>
-
-                        <section class="field-group">
-                            <h3>Phenotypes and complications</h3>
-                            <dl class="field-list">
-                                <div><dt>Complication samples collected</dt><dd>Not reported</dd></div>
-                                <div><dt>Pregnancy complications</dt><dd>Not reported</dd></div>
-                                <div><dt>Fetal complications listed</dt><dd>Not reported</dd></div>
-                                <div><dt>Fetal complications</dt><dd>Not reported</dd></div>
-                                <div><dt>Other phenotypes</dt><dd>Not reported</dd></div>
-                                <div><dt>Main topic</dt><dd>This study investigates the roles of protein arginine deiminases (PADIs) in mouse trophoblast stem cells (TSCs), showing that PADI function supports the pluripotent state of embryonic stem cells and promotes cellular differentiation.</dd></div>
-                            </dl>
-                        </section>
-                    </div>
-                </details>
-
-
-            </div>
-
-            <aside class="record-aside" aria-label="Record sources">
-                <section class="source-note">
-                    <h2>Record sources</h2>
-                    <dl class="source-status-list">
-                        <div><dt>Metadata</dt><dd>GEO</dd></div>
-                        <div>
-                            <dt>Publication</dt>
-                            <dd>Linked</dd>
-                        </div>
-                        <div>
-                            <dt>Review evidence</dt>
-                            <dd>Not linked</dd>
-                        </div>
-
-                    </dl>
-
-                    <div class="external-grid" aria-label="Record identifiers">
-
-                        <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE208305" target="_blank"
-                            rel="noopener">GEO: GSE208305</a>
-
-
-                        <a href="https://pubmed.ncbi.nlm.nih.gov/36010543/" target="_blank"
-                            rel="noopener">PMID: 36010543</a>
-
-
-                        <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9406452/" target="_blank"
-                            rel="noopener">PMC: PMC9406452</a>
-
-
-                        <a href="https://doi.org/10.3390/cells11162466" target="_blank" rel="noopener">DOI: 10.3390/cells11162466</a>
-
-                    </div>
-                </section>
-            </aside>
-        </section>
-
-
-
-        <nav class="entry-navigation" aria-label="Study record pages">
-
-            <a class="entry-page-link entry-page-arrow"
-                href="/placenta-research-database/entry/1159.html"
-                aria-label="Previous record" title="Previous record">&lsaquo;</a>
-
-
-
-            <a class="entry-page-link" href="/placenta-research-database/entry/1.html">1</a>
-            <span class="entry-page-ellipsis" aria-hidden="true">...</span>
-
-
-
-
-
-            <a class="entry-page-link"
-                href="/placenta-research-database/entry/1158.html">1158</a>
-
-
-
-
-
-            <a class="entry-page-link"
-                href="/placenta-research-database/entry/1159.html">1159</a>
-
-
-
-
-
-            <span class="entry-page-link is-current" aria-current="page">1160</span>
-
-
-
-
-
-            <a class="entry-page-link"
-                href="/placenta-research-database/entry/1161.html">1161</a>
-
-
-
-
-
-            <a class="entry-page-link"
-                href="/placenta-research-database/entry/1162.html">1162</a>
-
-
-
-
-
-            <span class="entry-page-ellipsis" aria-hidden="true">...</span>
-            <a class="entry-page-link"
-                href="/placenta-research-database/entry/1721.html">1721</a>
-
-
-
-            <a class="entry-page-link entry-page-arrow"
-                href="/placenta-research-database/entry/1161.html"
-                aria-label="Next record" title="Next record">&rsaquo;</a>
-
-        </nav>
     </main>
+    <footer class="site-footer">
+        <div class="wrap">
+            <a href="/placenta-research-database/about.html#sources">Sources and methods</a>
+            <a href="/placenta-research-database/about.html#search-help">Search help</a>
+        </div>
+    </footer>
+
+    <script src="/placenta-research-database/static/researchers.js?v=atlas-21" defer></script>
+    <script src="/placenta-research-database/static/years.js?v=atlas-20" defer></script>
+
+
+    <script src="/placenta-research-database/static/studies.js?v=atlas-23" defer></script>
+
+    <script src="/placenta-research-database/static/atlas.js?v=atlas-22" defer></script>
 
 </body>
-
 </html>

@@ -1,291 +1,70 @@
-<!DOCTYPE html>
+
+
+
+
+
+
+
+
+
+
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GSE109545 - Placenta Study Atlas</title>
-    <meta name="description" content="A novel role of Tet1/2 proteins in cell cycle progression of trophoblast stem cells">
-    <link rel="stylesheet" href="/placenta-research-database/static/style.css?v=20260813-8">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GSE109545 · Placenta Study Atlas</title>
+    <meta name="description" content="Explore placental omics studies in GEO and five other repositories. Find study metadata, pregnancy information and supporting publications.">
+    <link rel="icon" type="image/svg+xml" href="/placenta-research-database/static/atlas.svg">
+    <link rel="preload" href="/placenta-research-database/static/source-sans-3.woff2?v=atlas-16" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/placenta-research-database/static/style.css?v=atlas-22">
+    <meta name="robots" content="noindex">
+
+    <link rel="stylesheet" href="/placenta-research-database/static/years.css?v=atlas-20">
+
 </head>
-
-<body>
-    <nav class="topbar">
-        <a class="brand" href="/placenta-research-database/">Placenta Study Atlas</a>
-        <div class="nav-links">
-            <a href="/placenta-research-database/">Index</a>
-            <a class="active" href="/placenta-research-database/repository.html">Studies</a>
+<body data-site-base="/placenta-research-database/" data-page-suffix=".html">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="masthead">
+        <div class="wrap">
+            <a href="/placenta-research-database/" class="brand" aria-label="Placenta Study Atlas home">
+                <img width="42" height="42" src="/placenta-research-database/static/atlas.svg" alt="">
+                Placenta Study Atlas
+            </a>
+            <nav aria-label="Main">
+                <a href="/placenta-research-database/repository.html" class="index-link" aria-current="page">GEO studies</a>
+                <a href="/placenta-research-database/datasets.html"><span class="long-name">Other repositories</span><span class="small-name">Other data</span></a>
+                <a href="/placenta-research-database/about.html">About<span> the atlas</span></a>
+                <a class="suggest-link" href="/placenta-research-database/suggest.html">Suggest<span> a dataset</span></a>
+            </nav>
         </div>
-    </nav>
+    </header>
+    <main id="main">
+
+<article class="wrap record">
+    <nav class="record-nav"><a class="back-link" href="/placenta-research-database/repository.html"><svg class="chevron" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m6 2 6 6-6 6"/></svg> Browse GEO studies</a></nav>
+    <header class="record-title">
+        <h1>GEO series GSE109545</h1>
+        <p>This series appeared in an earlier edition of the atlas. The current workbook does not include it.</p>
+        <a class="browse" href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE109545">View GSE109545 in GEO <svg class="arrow" viewBox="0 0 20 16" width="18" height="16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1 8h17m-7-7 7 7-7 7"/></svg></a>
+    </header>
+</article>
 
-    <main class="detail-shell">
-        <a class="back-link" href="/placenta-research-database/repository.html">Back to studies</a>
-
-        <article class="detail-hero">
-            <div>
-                <p class="detail-accession">GSE109545</p>
-                <h1>A novel role of Tet1/2 proteins in cell cycle progression of trophoblast stem cells</h1>
-            </div>
-        </article>
-
-        <section class="record-strip" aria-label="Study summary">
-            <div>
-                <span>Organism</span>
-                <strong>Mus musculus</strong>
-            </div>
-            <div>
-                <span>Samples</span>
-                <strong>0</strong>
-            </div>
-            <div>
-                <span>Data type</span>
-                <strong>Expression profiling by high throughput sequencing, Genome binding/occupancy profiling by high throughput sequencing, Methylation profiling by high throughput sequencing</strong>
-            </div>
-            <div>
-                <span>Library strategy</span>
-                <strong>RNA-Seq, ChIP-Seq, Bisulfite-Seq</strong>
-            </div>
-            <div>
-                <span>Trimester</span>
-                <strong>Not reported</strong>
-            </div>
-            <div>
-                <span>Sample country</span>
-                <strong>Canada</strong>
-            </div>
-        </section>
-
-        <section class="record-layout">
-            <div class="record-content">
-                <details class="record-panel" id="study-details" open>
-                    <summary>
-                        <span>
-                            <strong>Study details</strong>
-                            <small>Samples, assay, platform, and submission</small>
-                        </span>
-                    </summary>
-                    <div class="record-panel-body">
-                        <section class="field-group sample-group">
-                            <h3>Sample characteristics</h3>
-
-                            <ul class="characteristic-list">
-
-                                <li>cell line: TS-Rs26</li>
-
-                                <li>cell type: Mouse trophoblast stem cells</li>
-
-                                <li>genotype: WT</li>
-
-                                <li>genotype: Tet1 -/-</li>
-
-                                <li>genotype: Tet1 -/- Tet2 -/-</li>
-
-                            </ul>
-
-                        </section>
-
-                        <div class="panel-grid">
-                            <section class="field-group">
-                                <h3>Assay and platform</h3>
-                                <dl class="field-list">
-                                    <div><dt>Extracted molecule</dt><dd>total RNA, genomic DNA</dd></div>
-                                    <div><dt>Library source</dt><dd>transcriptomic, genomic</dd></div>
-                                    <div><dt>Library selection</dt><dd>cDNA, ChIP, RANDOM</dd></div>
-                                    <div><dt>Instrument model</dt><dd>Illumina HiSeq 2500, Illumina MiSeq</dd></div>
-                                    <div><dt>Platform ID</dt><dd>GPL16417, GPL17021</dd></div>
-                                    <div><dt>SRA Study ID</dt><dd>SRP131356</dd></div>
-                                    <div><dt>BioProject ID</dt><dd>PRJNA431364</dd></div>
-                                    <div><dt>File types</dt><dd>tar, gz</dd></div>
-                                </dl>
-                            </section>
-
-                            <section class="field-group">
-                                <h3>Submission</h3>
-                                <dl class="field-list">
-                                    <div><dt>Organization</dt><dd>Babraham Institute</dd></div>
-                                    <div><dt>Contact</dt><dd>Myriam Hemberger</dd></div>
-                                    <div><dt>Email</dt><dd>Not reported</dd></div>
-                                    <div><dt>Submitter country</dt><dd>United Kingdom</dd></div>
-                                    <div><dt>Hospital / center</dt><dd>Rossant lab, Toronto, Canada</dd></div>
-                                    <div><dt>Submitted</dt><dd>01/24/2018</dd></div>
-                                    <div><dt>Last updated</dt><dd>03/21/2019</dd></div>
-                                    <div><dt>Supervisor / PI</dt><dd>Myriam Hemberger</dd></div>
-                                    <div><dt>Supervisor email</dt><dd>myriam.hemberger@babraham.ac.uk</dd></div>
-                                </dl>
-                            </section>
-                        </div>
-                    </div>
-                </details>
-
-
-                <details class="record-panel" id="methods">
-                    <summary>
-                        <span>
-                            <strong>Methods</strong>
-                            <small>Assay, extraction, and data processing text</small>
-                        </span>
-                    </summary>
-                    <div class="record-panel-body method-stack">
-
-                        <section class="method-block">
-                            <h3>Assay description</h3>
-                            <p class="long-text">ChIP-seq with 1 antibody (anti-Tet1) in one cell type (mouse trophoblast stem cells); RNA-seq of wild-type, Tet1 single knockout and Tet1/2 double knockout trophoblast stem cells, Bisulfite-seq of wild-type and Tet1 single knockout trophoblast stem cells.</p>
-                        </section>
-
-
-                        <section class="method-block">
-                            <h3>Extraction protocol</h3>
-                            <p class="long-text">Total RNA was extracted using TRI reagent (Sigma T9424), followed by DNase treatment using the TURBO-DNA-free kit (Life Technologies AM1907). For ChIP-seq, cells (1-2x108) were fixed in 2 mM DSG (Sigma 80424) for 45min and 1% formaldehyde in TS base media for 12 min, both at room temperature (RT). Fixation was stopped by 0.125M glycine. Cells were washed in buffer 1 (10 mM Hepes pH 7. 5, 10 mM EDTA, 0.5 mM EGTA, 0.75% Triton X-100), buffer 2 (10 mM Hepes pH 7.5, 200 mM NaCl, 1 mM EDTA, 0.5 mM EGTA) and lysed in the lysis/sonication buffer (150 mM NaCl, 25 mM Tris pH 7.5, 5 mM EDTA, 0.1% Triton, 1% SDS, 0.5% sodium deoxycholate on ice for 30min. Chromatin was sonicated 30sec on/30off for 25-30 cycles using the BioRuptor (Diagenode), diluted 1/10 with the dilution buffer (150 mM NaCl, 25 mM Tris pH 7.5, 5 mM EDTA, 1% Triton-X 100, 0.1% SDS, 0.5% sodium deoxycholate) and pre-cleared with protein G magnetic Dynabeads (Invitrogen 10004D) pre-blocked with BSA and tRNA. Immunoprecipitation was performed with 350 μg chromatin and 10 μg of antibody over night at 4oC and pre- blocked magnetic beads were added next morning for 7-8h. Beads were washed three times each with buffer A (150 mM NaCl, 25 mM Tris pH 7.5, 5 mM EDTA, 1% Triton-X 100, 0.1% SDS, 0.5% Sodium Deoxycolate), buffer B (50 mM Tris pH8.0, 500 mM NaCl, 0.1% SDS, 0.5% sodium deoxycholate, 1% NP40, 1 mM EDTA), buffer C (50 mM Tris pH8.0, 250 mM LiCl, 0.5% sodium deoxycholate, 1% NP40, 1 mM EDTA). DNA was eluted (1%SDS, 0.1M NaHCO3), reverse cross-linked overnight at 65oC and purified on PCR purification columns (Qiagen). For BS-seq, DNA from vector control (WT) and Tet1 KO cells was bisulfite-converted using the EpiTect kit (Qiagen). The Cdh1 locus was amplified with KAPA HiFi Hotstart Uracil+ ReadyMix (Roche Diagnostics Ltd KK2801). To generate RNA libraries, mRNA was isolated using the Dynabeads mRNA purification kit (Life Technologies 61006) and processed into indexed, strand-specific libraries using the ScriptSeq v2 RNA-Seq Library Preparation Kit (Epicentre SSV21106). Libraries were quantified and assessed using the KAPA Library Quantification Kit (KAPA Biosystems KK4824) and Bioanalyzer 2100 system (Agilent). Indexed libraries were sequenced with a 100bp single-end protocol on an Illumina HiSeq2500 sequencer. ChIP sequencing libraries were quantified as above by Bioanalyzer 2100 system (Agilent) and using the KAPA Library Quantification Kit (KAPA Biosystems KK4824). Indexed libraries from ChIP and Input samples were sequenced with a 50bp paired-end protocol on an Illumina HiSeq2500 sequencer. For BS-seq, libraries were amplified and indexed using KAPA HiFi HotStart ReadyMix (Roche Diagnostic Ltd KK2602). Libraries were quantified as above by Bioanalyzer 2100 system (Agilent) and using the KAPA Library Quantification Kit (KAPA Biosystems KK4824, and sequenced with a 150bp paired-end protocol on a MiSeq sequencer (Illumina), with 10% PhIX spike-in.</p>
-                        </section>
-
-
-                    </div>
-                </details>
-
-
-                <details class="record-panel" id="pregnancy-context">
-                    <summary>
-                        <span>
-                            <strong>Pregnancy and phenotype</strong>
-                            <small>Timing, participant metadata, and complications</small>
-                        </span>
-                    </summary>
-                    <div class="record-panel-body panel-grid">
-                        <section class="field-group">
-                            <h3>Timing and participants</h3>
-                            <dl class="field-list">
-                                <div><dt>Birthweight provided</dt><dd>Not reported</dd></div>
-                                <div><dt>GA at delivery provided</dt><dd>Not reported</dd></div>
-                                <div><dt>GA at delivery weeks</dt><dd>Not reported</dd></div>
-                                <div><dt>GA at collection provided</dt><dd>Not reported</dd></div>
-                                <div><dt>GA at collection weeks</dt><dd>Not reported</dd></div>
-                                <div><dt>Offspring sex provided</dt><dd>Not reported</dd></div>
-                                <div><dt>Parity provided</dt><dd>Not reported</dd></div>
-                                <div><dt>Gravidity provided</dt><dd>Not reported</dd></div>
-                                <div><dt>Race / ethnicity provided</dt><dd>Not reported</dd></div>
-                                <div><dt>Genetic ancestry provided</dt><dd>Not reported</dd></div>
-                                <div><dt>Mode of delivery provided</dt><dd>Not reported</dd></div>
-                            </dl>
-                        </section>
-
-                        <section class="field-group">
-                            <h3>Phenotypes and complications</h3>
-                            <dl class="field-list">
-                                <div><dt>Complication samples collected</dt><dd>Not reported</dd></div>
-                                <div><dt>Pregnancy complications</dt><dd>Not reported</dd></div>
-                                <div><dt>Fetal complications listed</dt><dd>Not reported</dd></div>
-                                <div><dt>Fetal complications</dt><dd>Not reported</dd></div>
-                                <div><dt>Other phenotypes</dt><dd>Not reported</dd></div>
-                                <div><dt>Main topic</dt><dd>This study demonstrates that TET1 and TET2 are jointly required to maintain the stem cell state of trophoblast stem cells (TSCs) by regulating epithelial integrity and cell-cycle progression.</dd></div>
-                            </dl>
-                        </section>
-                    </div>
-                </details>
-
-
-            </div>
-
-            <aside class="record-aside" aria-label="Record sources">
-                <section class="source-note">
-                    <h2>Record sources</h2>
-                    <dl class="source-status-list">
-                        <div><dt>Metadata</dt><dd>GEO</dd></div>
-                        <div>
-                            <dt>Publication</dt>
-                            <dd>Linked</dd>
-                        </div>
-                        <div>
-                            <dt>Review evidence</dt>
-                            <dd>Not linked</dd>
-                        </div>
-
-                    </dl>
-
-                    <div class="external-grid" aria-label="Record identifiers">
-
-                        <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE109545" target="_blank"
-                            rel="noopener">GEO: GSE109545</a>
-
-
-                        <a href="https://pubmed.ncbi.nlm.nih.gov/29576538/" target="_blank"
-                            rel="noopener">PMID: 29576538</a>
-
-
-                        <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5998911/" target="_blank"
-                            rel="noopener">PMC: PMC5998911</a>
-
-
-                        <a href="https://doi.org/10.1016/j.stemcr.2018.02.014" target="_blank" rel="noopener">DOI: 10.1016/j.stemcr.2018.02.014</a>
-
-                    </div>
-                </section>
-            </aside>
-        </section>
-
-
-
-        <nav class="entry-navigation" aria-label="Study record pages">
-
-            <a class="entry-page-link entry-page-arrow"
-                href="/placenta-research-database/entry/342.html"
-                aria-label="Previous record" title="Previous record">&lsaquo;</a>
-
-
-
-            <a class="entry-page-link" href="/placenta-research-database/entry/1.html">1</a>
-            <span class="entry-page-ellipsis" aria-hidden="true">...</span>
-
-
-
-
-
-            <a class="entry-page-link"
-                href="/placenta-research-database/entry/341.html">341</a>
-
-
-
-
-
-            <a class="entry-page-link"
-                href="/placenta-research-database/entry/342.html">342</a>
-
-
-
-
-
-            <span class="entry-page-link is-current" aria-current="page">343</span>
-
-
-
-
-
-            <a class="entry-page-link"
-                href="/placenta-research-database/entry/344.html">344</a>
-
-
-
-
-
-            <a class="entry-page-link"
-                href="/placenta-research-database/entry/345.html">345</a>
-
-
-
-
-
-            <span class="entry-page-ellipsis" aria-hidden="true">...</span>
-            <a class="entry-page-link"
-                href="/placenta-research-database/entry/1721.html">1721</a>
-
-
-
-            <a class="entry-page-link entry-page-arrow"
-                href="/placenta-research-database/entry/344.html"
-                aria-label="Next record" title="Next record">&rsaquo;</a>
-
-        </nav>
     </main>
+    <footer class="site-footer">
+        <div class="wrap">
+            <a href="/placenta-research-database/about.html#sources">Sources and methods</a>
+            <a href="/placenta-research-database/about.html#search-help">Search help</a>
+        </div>
+    </footer>
+
+    <script src="/placenta-research-database/static/researchers.js?v=atlas-21" defer></script>
+    <script src="/placenta-research-database/static/years.js?v=atlas-20" defer></script>
+
+
+    <script src="/placenta-research-database/static/studies.js?v=atlas-23" defer></script>
+
+    <script src="/placenta-research-database/static/atlas.js?v=atlas-22" defer></script>
 
 </body>
-
 </html>

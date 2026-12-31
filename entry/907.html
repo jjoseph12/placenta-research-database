@@ -1,365 +1,70 @@
-<!DOCTYPE html>
+
+
+
+
+
+
+
+
+
+
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GSE127918 - Placenta Study Atlas</title>
-    <meta name="description" content="Reconstruction of the decidual pathway in human endometrial cells using single-cell RNA-Seq">
-    <link rel="stylesheet" href="/placenta-research-database/static/style.css?v=20260813-8">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GSE127918 · Placenta Study Atlas</title>
+    <meta name="description" content="Explore placental omics studies in GEO and five other repositories. Find study metadata, pregnancy information and supporting publications.">
+    <link rel="icon" type="image/svg+xml" href="/placenta-research-database/static/atlas.svg">
+    <link rel="preload" href="/placenta-research-database/static/source-sans-3.woff2?v=atlas-16" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/placenta-research-database/static/style.css?v=atlas-22">
+    <meta name="robots" content="noindex">
+
+    <link rel="stylesheet" href="/placenta-research-database/static/years.css?v=atlas-20">
+
 </head>
-
-<body>
-    <nav class="topbar">
-        <a class="brand" href="/placenta-research-database/">Placenta Study Atlas</a>
-        <div class="nav-links">
-            <a href="/placenta-research-database/">Index</a>
-            <a class="active" href="/placenta-research-database/repository.html">Studies</a>
+<body data-site-base="/placenta-research-database/" data-page-suffix=".html">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="masthead">
+        <div class="wrap">
+            <a href="/placenta-research-database/" class="brand" aria-label="Placenta Study Atlas home">
+                <img width="42" height="42" src="/placenta-research-database/static/atlas.svg" alt="">
+                Placenta Study Atlas
+            </a>
+            <nav aria-label="Main">
+                <a href="/placenta-research-database/repository.html" class="index-link" aria-current="page">GEO studies</a>
+                <a href="/placenta-research-database/datasets.html"><span class="long-name">Other repositories</span><span class="small-name">Other data</span></a>
+                <a href="/placenta-research-database/about.html">About<span> the atlas</span></a>
+                <a class="suggest-link" href="/placenta-research-database/suggest.html">Suggest<span> a dataset</span></a>
+            </nav>
         </div>
-    </nav>
+    </header>
+    <main id="main">
+
+<article class="wrap record">
+    <nav class="record-nav"><a class="back-link" href="/placenta-research-database/repository.html"><svg class="chevron" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m6 2 6 6-6 6"/></svg> Browse GEO studies</a></nav>
+    <header class="record-title">
+        <h1>GEO series GSE127918</h1>
+        <p>This series appeared in an earlier edition of the atlas. The current workbook does not include it.</p>
+        <a class="browse" href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE127918">View GSE127918 in GEO <svg class="arrow" viewBox="0 0 20 16" width="18" height="16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1 8h17m-7-7 7 7-7 7"/></svg></a>
+    </header>
+</article>
 
-    <main class="detail-shell">
-        <a class="back-link" href="/placenta-research-database/repository.html">Back to studies</a>
-
-        <article class="detail-hero">
-            <div>
-                <p class="detail-accession">GSE127918</p>
-                <h1>Reconstruction of the decidual pathway in human endometrial cells using single-cell RNA-Seq</h1>
-            </div>
-        </article>
-
-        <section class="record-strip" aria-label="Study summary">
-            <div>
-                <span>Organism</span>
-                <strong>Homo sapiens</strong>
-            </div>
-            <div>
-                <span>Samples</span>
-                <strong>0</strong>
-            </div>
-            <div>
-                <span>Data type</span>
-                <strong>Expression profiling by high throughput sequencing</strong>
-            </div>
-            <div>
-                <span>Library strategy</span>
-                <strong>RNA-Seq</strong>
-            </div>
-            <div>
-                <span>Trimester</span>
-                <strong>1st</strong>
-            </div>
-            <div>
-                <span>Sample country</span>
-                <strong>United Kingdom</strong>
-            </div>
-        </section>
-
-        <section class="record-layout">
-            <div class="record-content">
-                <details class="record-panel" id="study-details" open>
-                    <summary>
-                        <span>
-                            <strong>Study details</strong>
-                            <small>Samples, assay, platform, and submission</small>
-                        </span>
-                    </summary>
-                    <div class="record-panel-body">
-                        <section class="field-group sample-group">
-                            <h3>Sample characteristics</h3>
-
-                            <ul class="characteristic-list">
-
-                                <li>tissue: Endometrial biopsy</li>
-
-                                <li>patient id: 17-350</li>
-
-                                <li>age: 39</li>
-
-                                <li>lh+: 8</li>
-
-                                <li>bmi: 24</li>
-
-                                <li>live-births: 0</li>
-
-                                <li>1st trimester losses: 2</li>
-
-                                <li>sample type: Freshly processed biopsy tissue</li>
-
-                                <li>sample processing: tissue dissociation</li>
-
-                                <li>patient id: 17-354</li>
-
-                                <li>age: 31</li>
-
-                                <li>bmi: 23</li>
-
-                                <li>1st trimester losses: 4</li>
-
-                                <li>patient id: 17-372</li>
-
-                                <li>bmi: 27</li>
-
-                                <li>1st trimester losses: 0</li>
-
-                                <li>patient id: 17-665</li>
-
-                                <li>age: 32</li>
-
-                                <li>lh+: 10</li>
-
-                                <li>bmi: 32</li>
-
-                                <li>patient id: 17-680</li>
-
-                                <li>age: 42</li>
-
-                                <li>bmi: 31</li>
-
-                                <li>live-births: 1</li>
-
-                                <li>patient id: 17-687</li>
-
-                                <li>age: 35</li>
-
-                                <li>bmi: 30</li>
-
-                                <li>1st trimester losses: 5</li>
-
-                                <li>tissue: Endometrial stromal cells</li>
-
-                                <li>patient id: 17-452</li>
-
-                                <li>age: 33</li>
-
-                                <li>lh+: 9</li>
-
-                                <li>bmi: 21</li>
-
-                                <li>1st trimester losses: 1</li>
-
-                                <li>sample type: Stromal cell culture</li>
-
-                                <li>sample processing: tissue dissociation, culture establishment and decidualisation</li>
-
-                                <li>patient id: 17-158</li>
-
-                                <li>age: 37</li>
-
-                                <li>patient id: 17-157</li>
-
-                                <li>age: 41</li>
-
-                                <li>lh+: 6</li>
-
-                                <li>bmi: 41</li>
-
-                            </ul>
-
-                        </section>
-
-                        <div class="panel-grid">
-                            <section class="field-group">
-                                <h3>Assay and platform</h3>
-                                <dl class="field-list">
-                                    <div><dt>Extracted molecule</dt><dd>polyA RNA</dd></div>
-                                    <div><dt>Library source</dt><dd>transcriptomic</dd></div>
-                                    <div><dt>Library selection</dt><dd>cDNA</dd></div>
-                                    <div><dt>Instrument model</dt><dd>Illumina NextSeq 500</dd></div>
-                                    <div><dt>Platform ID</dt><dd>GPL18573</dd></div>
-                                    <div><dt>SRA Study ID</dt><dd>SRP187723</dd></div>
-                                    <div><dt>BioProject ID</dt><dd>PRJNA525821</dd></div>
-                                    <div><dt>File types</dt><dd>gz</dd></div>
-                                </dl>
-                            </section>
-
-                            <section class="field-group">
-                                <h3>Submission</h3>
-                                <dl class="field-list">
-                                    <div><dt>Organization</dt><dd>University of Warwick</dd></div>
-                                    <div><dt>Contact</dt><dd>Jan J Brosens</dd></div>
-                                    <div><dt>Email</dt><dd>j.j.brosens@warwick.ac.uk</dd></div>
-                                    <div><dt>Submitter country</dt><dd>United Kingdom</dd></div>
-                                    <div><dt>Hospital / center</dt><dd>University Hospitals Coventry and Warwickshire</dd></div>
-                                    <div><dt>Submitted</dt><dd>03/06/2019</dd></div>
-                                    <div><dt>Last updated</dt><dd>11/06/2024</dd></div>
-                                    <div><dt>Supervisor / PI</dt><dd>Jan J. Brosens</dd></div>
-                                    <div><dt>Supervisor email</dt><dd>J.J.Brosens@warwick.ac.uk</dd></div>
-                                </dl>
-                            </section>
-                        </div>
-                    </div>
-                </details>
-
-
-                <details class="record-panel" id="methods">
-                    <summary>
-                        <span>
-                            <strong>Methods</strong>
-                            <small>Assay, extraction, and data processing text</small>
-                        </span>
-                    </summary>
-                    <div class="record-panel-body method-stack">
-
-                        <section class="method-block">
-                            <h3>Assay description</h3>
-                            <p class="long-text">Endometrial mid-luteal phase biopsies or timecourse of primary endometrial stromal cells decidualized in culture were recovered and subjected to single-cell analysis using nanoliter droplet barcoding and high throughput sequencing of RNA (Drop-Seq)</p>
-                        </section>
-
-
-                        <section class="method-block">
-                            <h3>Extraction protocol</h3>
-                            <p class="long-text">Endometrial pipelle biopsies were dissociated as described previously (Barros, Brosens and Brighton (2016) Isolation and Primary Culture of Various Cell Types from Whole Human Endometrial Biopsies, Bio-Protocol: 6(22); DOI: 10.21769/BioProtoc.2028) Cells in suspension were captured and lysed singly in nanoliter droplets, as described by Macosko et al (Cell. 2015 May 21;161(5):1202-1214. doi: 10.1016/j.cell.2015.05.002. PMID: 26000488). Libraries were prepared as described by Macosko et al (Cell. 2015 May 21;161(5):1202-1214. doi: 10.1016/j.cell.2015.05.002. PMID: 26000488).</p>
-                        </section>
-
-
-                    </div>
-                </details>
-
-
-                <details class="record-panel" id="pregnancy-context">
-                    <summary>
-                        <span>
-                            <strong>Pregnancy and phenotype</strong>
-                            <small>Timing, participant metadata, and complications</small>
-                        </span>
-                    </summary>
-                    <div class="record-panel-body panel-grid">
-                        <section class="field-group">
-                            <h3>Timing and participants</h3>
-                            <dl class="field-list">
-                                <div><dt>Birthweight provided</dt><dd>Not reported</dd></div>
-                                <div><dt>GA at delivery provided</dt><dd>Not reported</dd></div>
-                                <div><dt>GA at delivery weeks</dt><dd>Not reported</dd></div>
-                                <div><dt>GA at collection provided</dt><dd>Not reported</dd></div>
-                                <div><dt>GA at collection weeks</dt><dd>Not reported</dd></div>
-                                <div><dt>Offspring sex provided</dt><dd>Not reported</dd></div>
-                                <div><dt>Parity provided</dt><dd>Yes</dd></div>
-                                <div><dt>Gravidity provided</dt><dd>Not reported</dd></div>
-                                <div><dt>Race / ethnicity provided</dt><dd>Not reported</dd></div>
-                                <div><dt>Genetic ancestry provided</dt><dd>Not reported</dd></div>
-                                <div><dt>Mode of delivery provided</dt><dd>Not reported</dd></div>
-                            </dl>
-                        </section>
-
-                        <section class="field-group">
-                            <h3>Phenotypes and complications</h3>
-                            <dl class="field-list">
-                                <div><dt>Complication samples collected</dt><dd>Yes</dd></div>
-                                <div><dt>Pregnancy complications</dt><dd>Recurrent pregnancy loss</dd></div>
-                                <div><dt>Fetal complications listed</dt><dd>Not reported</dd></div>
-                                <div><dt>Fetal complications</dt><dd>Not reported</dd></div>
-                                <div><dt>Other phenotypes</dt><dd>Not reported</dd></div>
-                                <div><dt>Main topic</dt><dd>This paper reconstructs the decidual pathway at a single-cell level in vitro and demonstrates that stromal cells mount an acute stress response before emerging as decidual cells or senescent decidual cells. It identifies DIO2 and SCARA5 as markers and investigates the association between recurrent pregnancy loss and decidual response.</dd></div>
-                            </dl>
-                        </section>
-                    </div>
-                </details>
-
-
-            </div>
-
-            <aside class="record-aside" aria-label="Record sources">
-                <section class="source-note">
-                    <h2>Record sources</h2>
-                    <dl class="source-status-list">
-                        <div><dt>Metadata</dt><dd>GEO</dd></div>
-                        <div>
-                            <dt>Publication</dt>
-                            <dd>Linked</dd>
-                        </div>
-                        <div>
-                            <dt>Review evidence</dt>
-                            <dd>Not linked</dd>
-                        </div>
-
-                    </dl>
-
-                    <div class="external-grid" aria-label="Record identifiers">
-
-                        <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE127918" target="_blank"
-                            rel="noopener">GEO: GSE127918</a>
-
-
-                        <a href="https://pubmed.ncbi.nlm.nih.gov/31965050/" target="_blank"
-                            rel="noopener">PMID: 31965050</a>
-
-
-                        <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6972755/" target="_blank"
-                            rel="noopener">PMC: PMC6972755</a>
-
-
-                        <a href="https://doi.org/10.1038/s42003-020-0763-1" target="_blank" rel="noopener">DOI: 10.1038/s42003-020-0763-1</a>
-
-                    </div>
-                </section>
-            </aside>
-        </section>
-
-
-
-        <nav class="entry-navigation" aria-label="Study record pages">
-
-            <a class="entry-page-link entry-page-arrow"
-                href="/placenta-research-database/entry/906.html"
-                aria-label="Previous record" title="Previous record">&lsaquo;</a>
-
-
-
-            <a class="entry-page-link" href="/placenta-research-database/entry/1.html">1</a>
-            <span class="entry-page-ellipsis" aria-hidden="true">...</span>
-
-
-
-
-
-            <a class="entry-page-link"
-                href="/placenta-research-database/entry/905.html">905</a>
-
-
-
-
-
-            <a class="entry-page-link"
-                href="/placenta-research-database/entry/906.html">906</a>
-
-
-
-
-
-            <span class="entry-page-link is-current" aria-current="page">907</span>
-
-
-
-
-
-            <a class="entry-page-link"
-                href="/placenta-research-database/entry/908.html">908</a>
-
-
-
-
-
-            <a class="entry-page-link"
-                href="/placenta-research-database/entry/909.html">909</a>
-
-
-
-
-
-            <span class="entry-page-ellipsis" aria-hidden="true">...</span>
-            <a class="entry-page-link"
-                href="/placenta-research-database/entry/1721.html">1721</a>
-
-
-
-            <a class="entry-page-link entry-page-arrow"
-                href="/placenta-research-database/entry/908.html"
-                aria-label="Next record" title="Next record">&rsaquo;</a>
-
-        </nav>
     </main>
+    <footer class="site-footer">
+        <div class="wrap">
+            <a href="/placenta-research-database/about.html#sources">Sources and methods</a>
+            <a href="/placenta-research-database/about.html#search-help">Search help</a>
+        </div>
+    </footer>
+
+    <script src="/placenta-research-database/static/researchers.js?v=atlas-21" defer></script>
+    <script src="/placenta-research-database/static/years.js?v=atlas-20" defer></script>
+
+
+    <script src="/placenta-research-database/static/studies.js?v=atlas-23" defer></script>
+
+    <script src="/placenta-research-database/static/atlas.js?v=atlas-22" defer></script>
 
 </body>
-
 </html>

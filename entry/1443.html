@@ -1,295 +1,70 @@
-<!DOCTYPE html>
+
+
+
+
+
+
+
+
+
+
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>GSE35801 - Placenta Study Atlas</title>
-    <meta name="description" content="Gene expression profiles of decidualized human endometrial stromal cells knockdown for HOXA10">
-    <link rel="stylesheet" href="/placenta-research-database/static/style.css?v=20260813-8">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GSE35801 · Placenta Study Atlas</title>
+    <meta name="description" content="Explore placental omics studies in GEO and five other repositories. Find study metadata, pregnancy information and supporting publications.">
+    <link rel="icon" type="image/svg+xml" href="/placenta-research-database/static/atlas.svg">
+    <link rel="preload" href="/placenta-research-database/static/source-sans-3.woff2?v=atlas-16" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/placenta-research-database/static/style.css?v=atlas-22">
+    <meta name="robots" content="noindex">
+
+    <link rel="stylesheet" href="/placenta-research-database/static/years.css?v=atlas-20">
+
 </head>
-
-<body>
-    <nav class="topbar">
-        <a class="brand" href="/placenta-research-database/">Placenta Study Atlas</a>
-        <div class="nav-links">
-            <a href="/placenta-research-database/">Index</a>
-            <a class="active" href="/placenta-research-database/repository.html">Studies</a>
+<body data-site-base="/placenta-research-database/" data-page-suffix=".html">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="masthead">
+        <div class="wrap">
+            <a href="/placenta-research-database/" class="brand" aria-label="Placenta Study Atlas home">
+                <img width="42" height="42" src="/placenta-research-database/static/atlas.svg" alt="">
+                Placenta Study Atlas
+            </a>
+            <nav aria-label="Main">
+                <a href="/placenta-research-database/repository.html" class="index-link" aria-current="page">GEO studies</a>
+                <a href="/placenta-research-database/datasets.html"><span class="long-name">Other repositories</span><span class="small-name">Other data</span></a>
+                <a href="/placenta-research-database/about.html">About<span> the atlas</span></a>
+                <a class="suggest-link" href="/placenta-research-database/suggest.html">Suggest<span> a dataset</span></a>
+            </nav>
         </div>
-    </nav>
+    </header>
+    <main id="main">
+
+<article class="wrap record">
+    <nav class="record-nav"><a class="back-link" href="/placenta-research-database/repository.html"><svg class="chevron" viewBox="0 0 16 16" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m6 2 6 6-6 6"/></svg> Browse GEO studies</a></nav>
+    <header class="record-title">
+        <h1>GEO series GSE35801</h1>
+        <p>This series appeared in an earlier edition of the atlas. The current workbook does not include it.</p>
+        <a class="browse" href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE35801">View GSE35801 in GEO <svg class="arrow" viewBox="0 0 20 16" width="18" height="16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1 8h17m-7-7 7 7-7 7"/></svg></a>
+    </header>
+</article>
 
-    <main class="detail-shell">
-        <a class="back-link" href="/placenta-research-database/repository.html">Back to studies</a>
-
-        <article class="detail-hero">
-            <div>
-                <p class="detail-accession">GSE35801</p>
-                <h1>Gene expression profiles of decidualized human endometrial stromal cells knockdown for HOXA10</h1>
-            </div>
-        </article>
-
-        <section class="record-strip" aria-label="Study summary">
-            <div>
-                <span>Organism</span>
-                <strong>Homo sapiens</strong>
-            </div>
-            <div>
-                <span>Samples</span>
-                <strong>0</strong>
-            </div>
-            <div>
-                <span>Data type</span>
-                <strong>Expression profiling by array</strong>
-            </div>
-            <div>
-                <span>Library strategy</span>
-                <strong>Not reported</strong>
-            </div>
-            <div>
-                <span>Trimester</span>
-                <strong>Not reported</strong>
-            </div>
-            <div>
-                <span>Sample country</span>
-                <strong>India</strong>
-            </div>
-        </section>
-
-        <section class="record-layout">
-            <div class="record-content">
-                <details class="record-panel" id="study-details" open>
-                    <summary>
-                        <span>
-                            <strong>Study details</strong>
-                            <small>Samples, assay, platform, and submission</small>
-                        </span>
-                    </summary>
-                    <div class="record-panel-body">
-                        <section class="field-group sample-group">
-                            <h3>Sample characteristics</h3>
-
-                            <ul class="characteristic-list">
-
-                                <li>cell line: Primary culture of endometrial stromal cells</li>
-
-                                <li>sirna transfection: Control (scrambled siRNA)</li>
-
-                                <li>time: 24 hrs</li>
-
-                                <li>sirna transfection: Treated (HOXA10)</li>
-
-                                <li>time: 48 hrs</li>
-
-                                <li>time: 72 hrs</li>
-
-                            </ul>
-
-                        </section>
-
-                        <div class="panel-grid">
-                            <section class="field-group">
-                                <h3>Assay and platform</h3>
-                                <dl class="field-list">
-                                    <div><dt>Extracted molecule</dt><dd>total RNA</dd></div>
-                                    <div><dt>Library source</dt><dd>Not reported</dd></div>
-                                    <div><dt>Library selection</dt><dd>Not reported</dd></div>
-                                    <div><dt>Instrument model</dt><dd>Not reported</dd></div>
-                                    <div><dt>Platform ID</dt><dd>GPL15226</dd></div>
-                                    <div><dt>SRA Study ID</dt><dd>Not reported</dd></div>
-                                    <div><dt>BioProject ID</dt><dd>PRJNA152201</dd></div>
-                                    <div><dt>File types</dt><dd>tar</dd></div>
-                                </dl>
-                            </section>
-
-                            <section class="field-group">
-                                <h3>Submission</h3>
-                                <dl class="field-list">
-                                    <div><dt>Organization</dt><dd>National Institute for Research in Reproductive Health</dd></div>
-                                    <div><dt>Contact</dt><dd>Geeta Bhalchandra Godbole</dd></div>
-                                    <div><dt>Email</dt><dd>geetg7@gmail.com</dd></div>
-                                    <div><dt>Submitter country</dt><dd>India</dd></div>
-                                    <div><dt>Hospital / center</dt><dd>Not reported</dd></div>
-                                    <div><dt>Submitted</dt><dd>02/14/2012</dd></div>
-                                    <div><dt>Last updated</dt><dd>03/23/2012</dd></div>
-                                    <div><dt>Supervisor / PI</dt><dd>Not reported</dd></div>
-                                    <div><dt>Supervisor email</dt><dd>Not reported</dd></div>
-                                </dl>
-                            </section>
-                        </div>
-                    </div>
-                </details>
-
-
-                <details class="record-panel" id="methods">
-                    <summary>
-                        <span>
-                            <strong>Methods</strong>
-                            <small>Assay, extraction, and data processing text</small>
-                        </span>
-                    </summary>
-                    <div class="record-panel-body method-stack">
-
-                        <section class="method-block">
-                            <h3>Assay description</h3>
-                            <p class="long-text">In vitro decidualized priamry cultures of human endometrial strmal cells transfected with a siRNA againts HOXA10 or a scrambled siRNA. Cells harvested at 24, 48 and 72 h post transfection.  Dual channel hybridization with dye swap design in biological replicates</p>
-                        </section>
-
-
-                        <section class="method-block">
-                            <h3>Extraction protocol</h3>
-                            <p class="long-text">The siRNA transfected cells (HOXA10 siRNA and Scrambled siRNA) were harvested with chilled Trizol reagent (Invitrogen Corp, Carlsbad, USA). The volume of Trizol was maintained at 1 ml for every 1 x 106 cells. The cells with Trizol were stored at -80 degree centigrade until used for RNA extraction. The lysates were thawed at room temperature and passed through a 21-gauge needle for 10 times. This ensured that the lysates was uniformly homogenized. Post homogenization, the lysates were allowed to settle for 5 minutes at room temperature. The lysates were then spun at 12000 rpm for 15 minutes in a fixed angle rotor centrifuge at 4 degree centigrade. The upper aqueous phase was then transferred to a new microfuge tube and equal volumes of chilled 70% ethanol were added to the tubes. The ethanol-aqueous phase was mixed gently with a pipette and total RNA was purified using the RNeasy Mini kit (Qiagen, Valencia, USA). The lysates were then transferred to a purification column and spun at 10,000 rpm for 10 seconds. The flow-through is discarded and the column is filled with 500μl of RW1 buffer provided by the kit. The columns are spun at 10,000 rpm for 10 seconds and the flow-through is discarded. The columns are then filled with 500μl of RPE buffer and spun at 10,000 rpm for 10 seconds. The RPE buffer spin is repeated once more and a dry spin is performed by centrifugation of the empty column at 13,000 rpm for 2 minutes. The final elution step was performed by adding 32μl of nuclease free water and spinning the column for 5 minutes at 13,000 rpm. The concentration of the RNA is determined using 1μl of RNA with a Nanodrop spectro-photometer (ND-1000,). Amount of RNA per sample observed was 32-36µgs. Label Cy3 Label protocol The total RNA from control Scrambled siRNA transfected cells were labeled with fluorescent dyes (Cy3), whereas total RNA from HOXA10 siRNA transfected cells were labelled with Cy5 using the indirect labeling method. Briefly, twenty micrograms of total RNA from decidual cells were converted to cDNA using modified amino-allyl dUTP. The resultant cDNA was purified using the silica columns provided by the kit and subsequently used for dye conjugation. The purified cDNA was eluted in binding buffer and incubated with the DMSO dissolved Cy3 dye suspension for 3 hours in a thermo mixer at room temperature. Excess dye was quenched using 20mM hydroxylamine and the resultant labeled cDNA was again purified using the silica columns as provided by the kit. The purified and labeled cDNA was eluted using 65μL elution buffer. The exultant was dried under vacuum and resuspended in 65μl of hybridization buffer. The resuspended cDNA was heated at 95 degree centigrade for 5 minutes, flash chilled on ice and microfuged on ice before use in hybridization. Channel 2 Source name Primary Human endometrial stromal cells Organism Homo sapiens Characteristics cell line: Primary culture of endometrial stromal cells sirna transfection: Treated (HOXA10) time: 24 hrs Treatment protocol Decidualized cells were transfected with a siRNA againts HOXA10 (5nM concentration, 4.5ul HiPerfect Transfection reagent, Qiagen). Parallel scrambled siRNA (5nM, 4.5 ul transfection reagent) transfected cells were maintained as controls. Growth protocol Primary culture of endometrial stromal cells (endometrial tissue taken from early follicular phase of 5 women of age 30-46yrs)were passaged 3 times. The cells were administered with estradiol (10-8M) and progesterone (10-6M) (Sigma) for 18 days to induce decidualization in vitro. The decidualization was confirmed by checking high secreted levels of Insulin like growth factor binding protein-1 and Prolactin and high level of mRNA expression of HOXA10 as compared to control (vehicle control). These cells were transfected with HOXA10 siRNA (Qiagen Hiperfect transfection kit) and scrambled siRNA (that served as control). The cells were harvested after 24, 48 and 72 hrs and microarray was performed from total RNA.
-
-The siRNA transfected cells (HOXA10 siRNA and Scrambled siRNA) were harvested with chilled Trizol reagent (Invitrogen Corp, Carlsbad, USA). The volume of Trizol was maintained at 1 ml for every 1 x 106 cells. The cells with Trizol were stored at -80 degree centigrade until used for RNA extraction. The lysates were thawed at room temperature and passed through a 21-gauge needle for 10 times. This ensured that the lysates was uniformly homogenized. Post homogenization, the lysates were allowed to settle for 5 minutes at room temperature. The lysates were then spun at 12000 rpm for 15 minutes in a fixed angle rotor centrifuge at 4 degree centigrade. The upper aqueous phase was then transferred to a new microfuge tube and equal volumes of chilled 70% ethanol were added to the tubes. The ethanol-aqueous phase was mixed gently with a pipette and total RNA was purified using the RNeasy Mini kit (Qiagen, Valencia, USA). The lysates were then transferred to a purification column and spun at 10,000 rpm for 10 seconds. The flow-through is discarded and the column is filled with 500μl of RW1 buffer provided by the kit. The columns are spun at 10,000 rpm for 10 seconds and the flow-through is discarded. The columns are then filled with 500μl of RPE buffer and spun at 10,000 rpm for 10 seconds. The RPE buffer spin is repeated once more and a dry spin is performed by centrifugation of the empty column at 13,000 rpm for 2 minutes. The final elution step was performed by adding 32μl of nuclease free water and spinning the column for 5 minutes at 13,000 rpm. The concentration of the RNA is determined using 1μl of RNA with a Nanodrop spectro-photometer (ND-1000,). Amount of RNA per sample observed was 32-36µgs. Label Cy3 Label protocol The total RNA from control Scrambled siRNA transfected cells were labeled with fluorescent dyes (Cy3), whereas total RNA from HOXA10 siRNA transfected cells were labelled with Cy5 using the indirect labeling method. Briefly, twenty micrograms of total RNA from decidual cells were converted to cDNA using modified amino-allyl dUTP. The resultant cDNA was purified using the silica columns provided by the kit and subsequently used for dye conjugation. The purified cDNA was eluted in binding buffer and incubated with the DMSO dissolved Cy3 dye suspension for 3 hours in a thermo mixer at room temperature. Excess dye was quenched using 20mM hydroxylamine and the resultant labeled cDNA was again purified using the silica columns as provided by the kit. The purified and labeled cDNA was eluted using 65μL elution buffer. The exultant was dried under vacuum and resuspended in 65μl of hybridization buffer. The resuspended cDNA was heated at 95 degree centigrade for 5 minutes, flash chilled on ice and microfuged on ice before use in hybridization. Channel 2 Source name Primary Human endometrial stromal cells Organism Homo sapiens Characteristics cell line: Primary culture of endometrial stromal cells sirna transfection: Control (scrambled siRNA) time: 24 hrs Treatment protocol Decidualized cells were transfected with a siRNA againts HOXA10 (5nM concentration, 4.5ul HiPerfect Transfection reagent, Qiagen). Parallel scrambled siRNA (5nM, 4.5 ul transfection reagent) transfected cells were maintained as controls. Growth protocol Primary culture of endometrial stromal cells (endometrial tissue taken from early follicular phase of 5 women of age 30-46yrs)were passaged 3 times. The cells were administered with estradiol (10-8M) and progesterone (10-6M) (Sigma) for 18 days to induce decidualization in vitro. The decidualization was confirmed by checking high secreted levels of Insulin like growth factor binding protein-1 and Prolactin and high level of mRNA expression of HOXA10 as compared to control (vehicle control). These cells were transfected with HOXA10 siRNA (Qiagen Hiperfect transfection kit) and scrambled siRNA (that served as control). The cells were harvested after 24, 48 and 72 hrs and microarray was performed from total RNA.
-
-The siRNA transfected cells (HOXA10 siRNA and Scrambled siRNA) were harvested with chilled Trizol reagent (Invitrogen Corp, Carlsbad, USA). The volume of Trizol was maintained at 1 ml for every 1 x 106 cells. The cells with Trizol were stored at -80 degree centigrade until used for RNA extraction. The lysates were thawed at room temperature and passed through a 21-gauge needle for 10 times. This ensured that the lysates was uniformly homogenized. Post homogenization, the lysates were allowed to settle for 5 minutes at room temperature. The lysates were then spun at 12000 rpm for 15 minutes in a fixed angle rotor centrifuge at 4 degree centigrade. The upper aqueous phase was then transferred to a new microfuge tube and equal volumes of chilled 70% ethanol were added to the tubes. The ethanol-aqueous phase was mixed gently with a pipette and total RNA was purified using the RNeasy Mini kit (Qiagen, Valencia, USA). The lysates were then transferred to a purification column and spun at 10,000 rpm for 10 seconds. The flow-through is discarded and the column is filled with 500μl of RW1 buffer provided by the kit. The columns are spun at 10,000 rpm for 10 seconds and the flow-through is discarded. The columns are then filled with 500μl of RPE buffer and spun at 10,000 rpm for 10 seconds. The RPE buffer spin is repeated once more and a dry spin is performed by centrifugation of the empty column at 13,000 rpm for 2 minutes. The final elution step was performed by adding 32μl of nuclease free water and spinning the column for 5 minutes at 13,000 rpm. The concentration of the RNA is determined using 1μl of RNA with a Nanodrop spectro-photometer (ND-1000,). Amount of RNA per sample observed was 32-36µgs. Label Cy3 Label protocol The total RNA from control Scrambled siRNA transfected cells were labeled with fluorescent dyes (Cy3), whereas total RNA from HOXA10 siRNA transfected cells were labelled with Cy5 using the indirect labeling method. Briefly, twenty micrograms of total RNA from decidual cells were converted to cDNA using modified amino-allyl dUTP. The resultant cDNA was purified using the silica columns provided by the kit and subsequently used for dye conjugation. The purified cDNA was eluted in binding buffer and incubated with the DMSO dissolved Cy3 dye suspension for 3 hours in a thermo mixer at room temperature. Excess dye was quenched using 20mM hydroxylamine and the resultant labeled cDNA was again purified using the silica columns as provided by the kit. The purified and labeled cDNA was eluted using 65μL elution buffer. The exultant was dried under vacuum and resuspended in 65μl of hybridization buffer. The resuspended cDNA was heated at 95 degree centigrade for 5 minutes, flash chilled on ice and microfuged on ice before use in hybridization. Channel 2 Source name Primary Human endometrial stromal cells Organism Homo sapiens Characteristics cell line: Primary culture of endometrial stromal cells sirna transfection: Treated (HOXA10) time: 48 hrs Treatment protocol Decidualized cells were transfected with a siRNA againts HOXA10 (5nM concentration, 4.5ul HiPerfect Transfection reagent, Qiagen). Parallel scrambled siRNA (5nM, 4.5 ul transfection reagent) transfected cells were maintained as controls. Growth protocol Primary culture of endometrial stromal cells (endometrial tissue taken from early follicular phase of 5 women of age 30-46yrs)were passaged 3 times. The cells were administered with estradiol (10-8M) and progesterone (10-6M) (Sigma) for 18 days to induce decidualization in vitro. The decidualization was confirmed by checking high secreted levels of Insulin like growth factor binding protein-1 and Prolactin and high level of mRNA expression of HOXA10 as compared to control (vehicle control). These cells were transfected with HOXA10 siRNA (Qiagen Hiperfect transfection kit) and scrambled siRNA (that served as control). The cells were harvested after 24, 48 and 72 hrs and microarray was performed from total RNA.
-
-The siRNA transfected cells (HOXA10 siRNA and Scrambled siRNA) were harvested with chilled Trizol reagent (Invitrogen Corp, Carlsbad, USA). The volume of Trizol was maintained at 1 ml for every 1 x 106 cells. The cells with Trizol were stored at -80 degree centigrade until used for RNA extraction. The lysates were thawed at room temperature and passed through a 21-gauge needle for 10 times. This ensured that the lysates was uniformly homogenized. Post homogenization, the lysates were allowed to settle for 5 minutes at room temperature. The lysates were then spun at 12000 rpm for 15 minutes in a fixed angle rotor centrifuge at 4 degree centigrade. The upper aqueous phase was then transferred to a new microfuge tube and equal volumes of chilled 70% ethanol were added to the tubes. The ethanol-aqueous phase was mixed gently with a pipette and total RNA was purified using the RNeasy Mini kit (Qiagen, Valencia, USA). The lysates were then transferred to a purification column and spun at 10,000 rpm for 10 seconds. The flow-through is discarded and the column is filled with 500μl of RW1 buffer provided by the kit. The columns are spun at 10,000 rpm for 10 seconds and the flow-through is discarded. The columns are then filled with 500μl of RPE buffer and spun at 10,000 rpm for 10 seconds. The RPE buffer spin is repeated once more and a dry spin is performed by centrifugation of the empty column at 13,000 rpm for 2 minutes. The final elution step was performed by adding 32μl of nuclease free water and spinning the column for 5 minutes at 13,000 rpm. The concentration of the RNA is determined using 1μl of RNA with a Nanodrop spectro-photometer (ND-1000,). Amount of RNA per sample observed was 32-36µgs. Label Cy3 Label protocol The total RNA from control Scrambled siRNA transfected cells were labeled with fluorescent dyes (Cy3), whereas total RNA from HOXA10 siRNA transfected cells were labelled with Cy5 using the indirect labeling method. Briefly, twenty micrograms of total RNA from decidual cells were converted to cDNA using modified amino-allyl dUTP. The resultant cDNA was purified using the silica columns provided by the kit and subsequently used for dye conjugation. The purified cDNA was eluted in binding buffer and incubated with the DMSO dissolved Cy3 dye suspension for 3 hours in a thermo mixer at room temperature. Excess dye was quenched using 20mM hydroxylamine and the resultant labeled cDNA was again purified using the silica columns as provided by the kit. The purified and labeled cDNA was eluted using 65μL elution buffer. The exultant was dried under vacuum and resuspended in 65μl of hybridization buffer. The resuspended cDNA was heated at 95 degree centigrade for 5 minutes, flash chilled on ice and microfuged on ice before use in hybridization. Channel 2 Source name Primary Human endometrial stromal cells Organism Homo sapiens Characteristics cell line: Primary culture of endometrial stromal cells sirna transfection: Control (scrambled siRNA) time: 48 hrs Treatment protocol Decidualized cells were transfected with a siRNA againts HOXA10 (5nM concentration, 4.5ul HiPerfect Transfection reagent, Qiagen). Parallel scrambled siRNA (5nM, 4.5 ul transfection reagent) transfected cells were maintained as controls. Growth protocol Primary culture of endometrial stromal cells (endometrial tissue taken from early follicular phase of 5 women of age 30-46yrs)were passaged 3 times. The cells were administered with estradiol (10-8M) and progesterone (10-6M) (Sigma) for 18 days to induce decidualization in vitro. The decidualization was confirmed by checking high secreted levels of Insulin like growth factor binding protein-1 and Prolactin and high level of mRNA expression of HOXA10 as compared to control (vehicle control). These cells were transfected with HOXA10 siRNA (Qiagen Hiperfect transfection kit) and scrambled siRNA (that served as control). The cells were harvested after 24, 48 and 72 hrs and microarray was performed from total RNA.
-
-The siRNA transfected cells (HOXA10 siRNA and Scrambled siRNA) were harvested with chilled Trizol reagent (Invitrogen Corp, Carlsbad, USA). The volume of Trizol was maintained at 1 ml for every 1 x 106 cells. The cells with Trizol were stored at -80 degree centigrade until used for RNA extraction. The lysates were thawed at room temperature and passed through a 21-gauge needle for 10 times. This ensured that the lysates was uniformly homogenized. Post homogenization, the lysates were allowed to settle for 5 minutes at room temperature. The lysates were then spun at 12000 rpm for 15 minutes in a fixed angle rotor centrifuge at 4 degree centigrade. The upper aqueous phase was then transferred to a new microfuge tube and equal volumes of chilled 70% ethanol were added to the tubes. The ethanol-aqueous phase was mixed gently with a pipette and total RNA was purified using the RNeasy Mini kit (Qiagen, Valencia, USA). The lysates were then transferred to a purification column and spun at 10,000 rpm for 10 seconds. The flow-through is discarded and the column is filled with 500μl of RW1 buffer provided by the kit. The columns are spun at 10,000 rpm for 10 seconds and the flow-through is discarded. The columns are then filled with 500μl of RPE buffer and spun at 10,000 rpm for 10 seconds. The RPE buffer spin is repeated once more and a dry spin is performed by centrifugation of the empty column at 13,000 rpm for 2 minutes. The final elution step was performed by adding 32μl of nuclease free water and spinning the column for 5 minutes at 13,000 rpm. The concentration of the RNA is determined using 1μl of RNA with a Nanodrop spectro-photometer (ND-1000,). Amount of RNA per sample observed was 32-36µgs. Label Cy3 Label protocol The total RNA from control Scrambled siRNA transfected cells were labeled with fluorescent dyes (Cy3), whereas total RNA from HOXA10 siRNA transfected cells were labelled with Cy5 using the indirect labeling method. Briefly, twenty micrograms of total RNA from decidual cells were converted to cDNA using modified amino-allyl dUTP. The resultant cDNA was purified using the silica columns provided by the kit and subsequently used for dye conjugation. The purified cDNA was eluted in binding buffer and incubated with the DMSO dissolved Cy3 dye suspension for 3 hours in a thermo mixer at room temperature. Excess dye was quenched using 20mM hydroxylamine and the resultant labeled cDNA was again purified using the silica columns as provided by the kit. The purified and labeled cDNA was eluted using 65μL elution buffer. The exultant was dried under vacuum and resuspended in 65μl of hybridization buffer. The resuspended cDNA was heated at 95 degree centigrade for 5 minutes, flash chilled on ice and microfuged on ice before use in hybridization. Channel 2 Source name Primary Human endometrial stromal cells Organism Homo sapiens Characteristics cell line: Primary culture of endometrial stromal cells sirna transfection: Treated (HOXA10) time: 72 hrs Treatment protocol Decidualized cells were transfected with a siRNA againts HOXA10 (5nM concentration, 4.5ul HiPerfect Transfection reagent, Qiagen). Parallel scrambled siRNA (5nM, 4.5 ul transfection reagent) transfected cells were maintained as controls. Growth protocol Primary culture of endometrial stromal cells (endometrial tissue taken from early follicular phase of 5 women of age 30-46yrs)were passaged 3 times. The cells were administered with estradiol (10-8M) and progesterone (10-6M) (Sigma) for 18 days to induce decidualization in vitro. The decidualization was confirmed by checking high secreted levels of Insulin like growth factor binding protein-1 and Prolactin and high level of mRNA expression of HOXA10 as compared to control (vehicle control). These cells were transfected with HOXA10 siRNA (Qiagen Hiperfect transfection kit) and scrambled siRNA (that served as control). The cells were harvested after 24, 48 and 72 hrs and microarray was performed from total RNA.
-
-The siRNA transfected cells (HOXA10 siRNA and Scrambled siRNA) were harvested with chilled Trizol reagent (Invitrogen Corp, Carlsbad, USA). The volume of Trizol was maintained at 1 ml for every 1 x 106 cells. The cells with Trizol were stored at -80 degree centigrade until used for RNA extraction. The lysates were thawed at room temperature and passed through a 21-gauge needle for 10 times. This ensured that the lysates was uniformly homogenized. Post homogenization, the lysates were allowed to settle for 5 minutes at room temperature. The lysates were then spun at 12000 rpm for 15 minutes in a fixed angle rotor centrifuge at 4 degree centigrade. The upper aqueous phase was then transferred to a new microfuge tube and equal volumes of chilled 70% ethanol were added to the tubes. The ethanol-aqueous phase was mixed gently with a pipette and total RNA was purified using the RNeasy Mini kit (Qiagen, Valencia, USA). The lysates were then transferred to a purification column and spun at 10,000 rpm for 10 seconds. The flow-through is discarded and the column is filled with 500μl of RW1 buffer provided by the kit. The columns are spun at 10,000 rpm for 10 seconds and the flow-through is discarded. The columns are then filled with 500μl of RPE buffer and spun at 10,000 rpm for 10 seconds. The RPE buffer spin is repeated once more and a dry spin is performed by centrifugation of the empty column at 13,000 rpm for 2 minutes. The final elution step was performed by adding 32μl of nuclease free water and spinning the column for 5 minutes at 13,000 rpm. The concentration of the RNA is determined using 1μl of RNA with a Nanodrop spectro-photometer (ND-1000,). Amount of RNA per sample observed was 32-36µgs. Label Cy3 Label protocol The total RNA from control Scrambled siRNA transfected cells were labeled with fluorescent dyes (Cy3), whereas total RNA from HOXA10 siRNA transfected cells were labelled with Cy5 using the indirect labeling method. Briefly, twenty micrograms of total RNA from decidual cells were converted to cDNA using modified amino-allyl dUTP. The resultant cDNA was purified using the silica columns provided by the kit and subsequently used for dye conjugation. The purified cDNA was eluted in binding buffer and incubated with the DMSO dissolved Cy3 dye suspension for 3 hours in a thermo mixer at room temperature. Excess dye was quenched using 20mM hydroxylamine and the resultant labeled cDNA was again purified using the silica columns as provided by the kit. The purified and labeled cDNA was eluted using 65μL elution buffer. The exultant was dried under vacuum and resuspended in 65μl of hybridization buffer. The resuspended cDNA was heated at 95 degree centigrade for 5 minutes, flash chilled on ice and microfuged on ice before use in hybridization. Channel 2 Source name Primary Human endometrial stromal cells Organism Homo sapiens Characteristics cell line: Primary culture of endometrial stromal cells sirna transfection: Control (scrambled siRNA) time: 72 hrs Treatment protocol Decidualized cells were transfected with a siRNA againts HOXA10 (5nM concentration, 4.5ul HiPerfect Transfection reagent, Qiagen). Parallel scrambled siRNA (5nM, 4.5 ul transfection reagent) transfected cells were maintained as controls. Growth protocol Primary culture of endometrial stromal cells (endometrial tissue taken from early follicular phase of 5 women of age 30-46yrs)were passaged 3 times. The cells were administered with estradiol (10-8M) and progesterone (10-6M) (Sigma) for 18 days to induce decidualization in vitro. The decidualization was confirmed by checking high secreted levels of Insulin like growth factor binding protein-1 and Prolactin and high level of mRNA expression of HOXA10 as compared to control (vehicle control). These cells were transfected with HOXA10 siRNA (Qiagen Hiperfect transfection kit) and scrambled siRNA (that served as control). The cells were harvested after 24, 48 and 72 hrs and microarray was performed from total RNA.</p>
-                        </section>
-
-
-                    </div>
-                </details>
-
-
-                <details class="record-panel" id="pregnancy-context">
-                    <summary>
-                        <span>
-                            <strong>Pregnancy and phenotype</strong>
-                            <small>Timing, participant metadata, and complications</small>
-                        </span>
-                    </summary>
-                    <div class="record-panel-body panel-grid">
-                        <section class="field-group">
-                            <h3>Timing and participants</h3>
-                            <dl class="field-list">
-                                <div><dt>Birthweight provided</dt><dd>Not reported</dd></div>
-                                <div><dt>GA at delivery provided</dt><dd>Not reported</dd></div>
-                                <div><dt>GA at delivery weeks</dt><dd>Not reported</dd></div>
-                                <div><dt>GA at collection provided</dt><dd>Not reported</dd></div>
-                                <div><dt>GA at collection weeks</dt><dd>Not reported</dd></div>
-                                <div><dt>Offspring sex provided</dt><dd>Not reported</dd></div>
-                                <div><dt>Parity provided</dt><dd>Not reported</dd></div>
-                                <div><dt>Gravidity provided</dt><dd>Not reported</dd></div>
-                                <div><dt>Race / ethnicity provided</dt><dd>Not reported</dd></div>
-                                <div><dt>Genetic ancestry provided</dt><dd>Not reported</dd></div>
-                                <div><dt>Mode of delivery provided</dt><dd>Not reported</dd></div>
-                            </dl>
-                        </section>
-
-                        <section class="field-group">
-                            <h3>Phenotypes and complications</h3>
-                            <dl class="field-list">
-                                <div><dt>Complication samples collected</dt><dd>Not reported</dd></div>
-                                <div><dt>Pregnancy complications</dt><dd>Not reported</dd></div>
-                                <div><dt>Fetal complications listed</dt><dd>Not reported</dd></div>
-                                <div><dt>Fetal complications</dt><dd>Not reported</dd></div>
-                                <div><dt>Other phenotypes</dt><dd>Not reported</dd></div>
-                                <div><dt>Main topic</dt><dd>Not reported</dd></div>
-                            </dl>
-                        </section>
-                    </div>
-                </details>
-
-
-            </div>
-
-            <aside class="record-aside" aria-label="Record sources">
-                <section class="source-note">
-                    <h2>Record sources</h2>
-                    <dl class="source-status-list">
-                        <div><dt>Metadata</dt><dd>GEO</dd></div>
-                        <div>
-                            <dt>Publication</dt>
-                            <dd>Not linked</dd>
-                        </div>
-                        <div>
-                            <dt>Review evidence</dt>
-                            <dd>Not linked</dd>
-                        </div>
-
-                    </dl>
-
-                    <div class="external-grid" aria-label="Record identifiers">
-
-                        <a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE35801" target="_blank"
-                            rel="noopener">GEO: GSE35801</a>
-
-
-
-
-                    </div>
-                </section>
-            </aside>
-        </section>
-
-
-
-        <nav class="entry-navigation" aria-label="Study record pages">
-
-            <a class="entry-page-link entry-page-arrow"
-                href="/placenta-research-database/entry/1442.html"
-                aria-label="Previous record" title="Previous record">&lsaquo;</a>
-
-
-
-            <a class="entry-page-link" href="/placenta-research-database/entry/1.html">1</a>
-            <span class="entry-page-ellipsis" aria-hidden="true">...</span>
-
-
-
-
-
-            <a class="entry-page-link"
-                href="/placenta-research-database/entry/1441.html">1441</a>
-
-
-
-
-
-            <a class="entry-page-link"
-                href="/placenta-research-database/entry/1442.html">1442</a>
-
-
-
-
-
-            <span class="entry-page-link is-current" aria-current="page">1443</span>
-
-
-
-
-
-            <a class="entry-page-link"
-                href="/placenta-research-database/entry/1444.html">1444</a>
-
-
-
-
-
-            <a class="entry-page-link"
-                href="/placenta-research-database/entry/1445.html">1445</a>
-
-
-
-
-
-            <span class="entry-page-ellipsis" aria-hidden="true">...</span>
-            <a class="entry-page-link"
-                href="/placenta-research-database/entry/1721.html">1721</a>
-
-
-
-            <a class="entry-page-link entry-page-arrow"
-                href="/placenta-research-database/entry/1444.html"
-                aria-label="Next record" title="Next record">&rsaquo;</a>
-
-        </nav>
     </main>
+    <footer class="site-footer">
+        <div class="wrap">
+            <a href="/placenta-research-database/about.html#sources">Sources and methods</a>
+            <a href="/placenta-research-database/about.html#search-help">Search help</a>
+        </div>
+    </footer>
+
+    <script src="/placenta-research-database/static/researchers.js?v=atlas-21" defer></script>
+    <script src="/placenta-research-database/static/years.js?v=atlas-20" defer></script>
+
+
+    <script src="/placenta-research-database/static/studies.js?v=atlas-23" defer></script>
+
+    <script src="/placenta-research-database/static/atlas.js?v=atlas-22" defer></script>
 
 </body>
-
 </html>
